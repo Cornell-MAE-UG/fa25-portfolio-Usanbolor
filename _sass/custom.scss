@@ -59,7 +59,9 @@ footer {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .project-item img {
@@ -152,7 +154,7 @@ footer {
 
 .project-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   gap: 20px;
   padding: 20px;
   margin: 0 auto;
