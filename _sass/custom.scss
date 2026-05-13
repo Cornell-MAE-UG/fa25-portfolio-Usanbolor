@@ -212,3 +212,32 @@ footer {
 }
 
 
+.gallery-item {
+  text-align: center !important;
+  transition: transform 0.3s ease !important;
+  max-width: 250px !important;
+  height: auto !important;
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+.gallery-item img {
+  width: 100% !important;
+  height: 220px !important;
+  display: block !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 8px !important;
+  background: white !important;
+}
+
+.gallery-item p {
+  margin: 13px 0 !important;
+  font-size: 1rem !important;
+  line-height: 1.4 !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+}
+
+
