@@ -1,10 +1,11 @@
 ---
 layout: project
-title: Engineering Ethics and Accountability: A Case Study of the Boeing 737 MAX
-description: Detailed analysis on ethical issues regarding the Boeing 737 MAX trajedies.
+title: "Engineering Ethics and Accountability: A Case Study of the Boeing 737 MAX"
+description: "Detailed analysis on ethical issues regarding the Boeing 737 MAX trajedies."
 technologies: 
 image: /assets/images/crash.png
 ---
+
 
 Ethics in engineering is a vital component of successful innovation. Although the broader impacts of an innovation may not be immediately apparent, engineering decisions can significantly affect numerous individuals, including consumers, stakeholders, engineers, and the surrounding community. Throughout the Engineers and Society course, we examined tragedies that resulted in devastating losses for families and left the public questioning its trust in engineers, corporations, and regulatory institutions. One such tragedy is the Boeing 737 MAX crashes, which highlight the consequences of ethical shortcomings in engineering decision-making. This report examines the Boeing 737 MAX case in greater depth, analyzing the ethical concerns surrounding the crashes, the responsibilities of the parties involved, and the importance of prioritizing public safety in engineering.
 
