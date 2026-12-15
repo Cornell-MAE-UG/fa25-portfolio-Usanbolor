@@ -19,6 +19,7 @@ Our team selected the NACA 4412 airfoil based on its cambered geometry and aerod
 
 The manufactured blades were tested in a three-blade configuration in a wind tunnel at wind velocities of 4.0, 4.5, and 5.0 m/s. By varying the applied braking torque, we collected rotational speed and torque measurements to evaluate shaft power, aerodynamic efficiency, and operating range. At the design wind velocity, the turbine achieved a peak power of 0.333 W at 1,545 RPM, within approximately 6% of the predicted rotational speed. The maximum measured power across all experiments was 0.494 W. Further analysis identified opportunities to improve aerodynamic efficiency and maximize expected power across the wind speed distribution rather than at a single operating condition.
 
+![Blade Design]({{ site.baseurl }}/assets/images/image1.png)
 
 **My Contribution**
 
